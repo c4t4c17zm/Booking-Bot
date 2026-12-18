@@ -1,0 +1,32 @@
+{
+  "name": "salon-booking-bot",
+  "version": "1.0.0",
+  "description": "Telegram-бот для онлайн-записи клиентов в салон или мастерскую: grammY + Google Sheets + node-cron",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js",
+    "key-to-env": "node scripts/key-to-env.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "grammy",
+    "google-sheets",
+    "booking",
+    "node-cron"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@googleapis/sheets": "^14.0.0",
+    "dotenv": "^17.2.0",
+    "grammy": "^1.38.0",
+    "luxon": "^3.7.0",
+    "node-cron": "^4.2.0"
+  }
+}
