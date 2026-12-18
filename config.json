@@ -1,0 +1,30 @@
+{
+  "businessName": "Студия «Ножницы»",
+  "address": "ул. Примерная, 1",
+  "timezone": "Europe/Moscow",
+  "slotStepMinutes": 30,
+  "bookingDaysAhead": 14,
+  "minLeadTimeMinutes": 60,
+  "cancelDeadlineMinutes": 120,
+  "reminders": {
+    "hoursBefore": [24, 2]
+  },
+  "workingHours": {
+    "mon": { "start": "10:00", "end": "20:00" },
+    "tue": { "start": "10:00", "end": "20:00" },
+    "wed": { "start": "10:00", "end": "20:00" },
+    "thu": { "start": "10:00", "end": "20:00" },
+    "fri": { "start": "10:00", "end": "20:00" },
+    "sat": { "start": "11:00", "end": "18:00" },
+    "sun": null
+  },
+  "breaks": [
+    { "start": "14:00", "end": "15:00" }
+  ],
+  "services": [
+    { "id": "haircut", "name": "Мужская стрижка", "durationMinutes": 60, "price": 1500 },
+    { "id": "beard", "name": "Оформление бороды", "durationMinutes": 30, "price": 800 },
+    { "id": "combo", "name": "Стрижка + борода", "durationMinutes": 90, "price": 2100 },
+    { "id": "kids", "name": "Детская стрижка", "durationMinutes": 45, "price": 1000 }
+  ]
+}
